@@ -1,0 +1,19 @@
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# SQLite Datenbanken
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
